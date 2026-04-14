@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | HARSHS CONSTRUCTIONS</title>
+  <meta name="description" content="Harshs Constructions - Building Tomorrow's Landmarks in Chennai." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+<div id="app">
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" class="home-page">
+    <div class="container nav-inner">
+      <a href="#" onclick="navigate('home');return false;" class="brand" id="brand-link">
+        HARSHS<br>CONSTRUCTIONS
+      </a>
+      <nav class="desktop-nav" id="desktop-nav">
+        <a href="#" onclick="navigate('home');return false;" data-page="home">Home</a>
+        <a href="#" onclick="navigate('about');return false;" data-page="about">About</a>
+        <a href="#" onclick="navigate('projects');return false;" data-page="projects">Projects</a>
+        <a href="#" onclick="navigate('contact');return false;" data-page="contact">Contact</a>
+      </nav>
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+        <svg id="menu-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="close-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;stroke:var(--charcoal)"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer">
+    <nav id="drawer-nav">
+      <a href="#" onclick="navigate('home');return false;" data-page="home">Home</a>
+      <a href="#" onclick="navigate('about');return false;" data-page="about">About</a>
+      <a href="#" onclick="navigate('projects');return false;" data-page="projects">Projects</a>
+      <a href="#" onclick="navigate('contact');return false;" data-page="contact">Contact</a>
+    </nav>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="page-content">
+
+    <!-- ========== HOME PAGE ========== -->
+    <div id="page-home" class="page active">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-bg">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80" alt="Modern architecture" />
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+          <h1>HARSHS<br>CONSTRUCTIONS</h1>
+          <p>Building Tomorrow's Landmarks</p>
+          <a href="#" onclick="navigate('projects');return false;" class="btn-primary">
+            View Our Projects
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- About Intro -->
+      <section class="about-intro">
+        <div class="container">
+          <div class="about-intro-inner">
+            <h2 class="fade-up">We shape spaces that shape the future.</h2>
+            <p class="fade-up">
+              Based in Chennai, Harshs Constructions is a premier construction firm dedicated to architectural excellence. We blend innovative design with uncompromising craftsmanship to create residential, commercial, and interior spaces that stand the test of time.
+            </p>
+            <a href="#" onclick="navigate('about');return false;" class="link-underline fade-up">Learn More About Us</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section class="featured">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>Featured Work</h2>
+              <p>A selection of our most recent landmarks.</p>
+            </div>
+            <a href="#" onclick="navigate('projects');return false;" class="link-arrow">
+              All Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+          <div class="projects-grid-3" id="featured-grid">
+            <!-- Populated by JS -->
+          </div>
+          <div style="margin-top:3rem;text-align:center;" class="mobile-all-link">
+            <a href="#" onclick="navigate('projects');return false;" class="link-arrow" style="display:inline-flex;">
+              All Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section class="stats-bar">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="fade-up"><div class="stat-value">15+</div><div class="stat-label">Years of Experience</div></div>
+            <div class="fade-up"><div class="stat-value">200+</div><div class="stat-label">Projects Completed</div></div>
+            <div class="fade-up"><div class="stat-value">150+</div><div class="stat-label">Happy Clients</div></div>
+            <div class="fade-up"><div class="stat-value">50+</div><div class="stat-label">Team Members</div></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========== ABOUT PAGE ========== -->
+    <div id="page-about" class="page">
+      <section class="page-hero">
+        <div class="container">
+          <h1>About Us</h1>
+          <div class="accent-bar"></div>
+        </div>
+      </section>
+
+      <section class="story-section">
+        <div class="container">
+          <div class="two-col">
+            <div class="fade-left">
+              <h2>A legacy built on precision, passion, and purpose.</h2>
+              <div class="text-body">
+                <p>Founded in 2009, Harshs Constructions began with a singular vision: to elevate the architectural landscape of Chennai through uncompromising quality and innovative design.</p>
+                <p>We believe that every structure we build is a testament to our clients' aspirations and our own dedication to the craft. From intimate residential interiors to sprawling commercial complexes, our approach remains consistent—we listen, we envision, and we execute with absolute precision.</p>
+                <p>Our team of architects, engineers, and craftsmen work in seamless harmony, ensuring that the transition from blueprint to reality is flawless. We don't just build structures; we craft environments that inspire, function, and endure.</p>
+              </div>
+            </div>
+            <div class="story-img-wrap fade-right">
+              <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80" alt="Architectural details" />
+              <div class="story-img-decor"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="leadership">
+        <div class="container">
+          <div class="section-center">
+            <h2>Our Leadership</h2>
+            <p>The visionaries guiding our commitment to excellence.</p>
+          </div>
+          <div class="team-grid">
+            <div class="team-card fade-up">
+              <div class="img-wrap"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80" alt="Harshvardhan R." /></div>
+              <h3>Harshvardhan R.</h3>
+              <p class="role">Founder &amp; Principal Architect</p>
+              <p>With over two decades of experience in luxury residential and commercial architecture, Harshvardhan leads the creative vision of the firm.</p>
+            </div>
+            <div class="team-card fade-up" style="transition-delay:0.2s">
+              <div class="img-wrap"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80" alt="Priya Sharma" /></div>
+              <h3>Priya Sharma</h3>
+              <p class="role">Head of Interior Design</p>
+              <p>Priya brings a refined aesthetic and meticulous attention to detail to every interior project, specializing in bespoke material selection.</p>
+            </div>
+            <div class="team-card fade-up" style="transition-delay:0.4s">
+              <div class="img-wrap"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=800&q=80" alt="Karthik N." /></div>
+              <h3>Karthik N.</h3>
+              <p class="role">Chief Project Engineer</p>
+              <p>Ensuring structural integrity and flawless execution, Karthik oversees all on-site operations and technical implementations.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="certs">
+        <div class="container">
+          <div class="section-center">
+            <h2 style="color:var(--charcoal)">Certifications &amp; Awards</h2>
+            <p>Recognized for our adherence to global standards.</p>
+          </div>
+          <div class="certs-grid">
+            <div class="cert-card fade-up">
+              <div class="cert-icon">
+                <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>ISO 9001:2015</h3>
+              <p>Quality Management System</p>
+            </div>
+            <div class="cert-card fade-up" style="transition-delay:0.1s">
+              <div class="cert-icon">
+                <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 10 10"/><path d="M12 2a10 10 0 0 0-10 10"/><path d="M12 22a10 10 0 0 0 10-10"/><path d="M12 22a10 10 0 0 1-10-10"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <h3>IGBC Member</h3>
+              <p>Indian Green Building Council</p>
+            </div>
+            <div class="cert-card fade-up" style="transition-delay:0.2s">
+              <div class="cert-icon">
+                <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </div>
+              <h3>RERA Registered</h3>
+              <p>Compliant with Real Estate Authority</p>
+            </div>
+            <div class="cert-card fade-up" style="transition-delay:0.3s">
+              <div class="cert-icon">
+                <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+              <h3>Excellence Award 2023</h3>
+              <p>Best Luxury Residential Project</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========== PROJECTS PAGE ========== -->
+    <div id="page-projects" class="page">
+      <section class="projects-header">
+        <div class="container">
+          <h1>Selected Works</h1>
+          <div class="filters-bar">
+            <div class="sector-filters" id="sector-filters">
+              <button class="active" data-filter="All">All</button>
+              <button data-filter="Residential">Residential</button>
+              <button data-filter="Commercial">Commercial</button>
+              <button data-filter="Interior">Interior</button>
+            </div>
+            <div class="size-filters">
+              <span class="size-label">Scale:</span>
+              <div id="size-filters">
+                <button class="active" data-size="All">All</button>
+                <button data-size="Small">Small</button>
+                <button data-size="Medium">Medium</button>
+                <button data-size="Large">Large</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="container">
+        <div class="masonry" id="masonry-grid"></div>
+        <div class="no-results" id="no-results" style="display:none;">
+          <p>No projects found matching these criteria.</p>
+          <button onclick="clearFilters()">Clear Filters</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== PROJECT DETAIL PAGE ========== -->
+    <div id="page-detail" class="page">
+      <div id="detail-content"></div>
+    </div>
+
+    <!-- ========== CONTACT PAGE ========== -->
+    <div id="page-contact" class="page">
+      <section class="contact-header">
+        <div class="container">
+          <h1>Let's Talk</h1>
+          <p>Whether you have a clear vision or just the beginning of an idea, we're here to help bring your architectural aspirations to life.</p>
+        </div>
+      </section>
+
+      <section class="contact-body">
+        <div class="container">
+          <div class="contact-grid">
+            <!-- Form -->
+            <div class="form-section fade-left">
+              <h2>Send an Inquiry</h2>
+              <div id="success-msg" class="success-msg" style="display:none;">
+                <h3>Thank You</h3>
+                <p>Your message has been received. Our team will contact you shortly.</p>
+              </div>
+              <form id="contact-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" />
+                  </div>
+                  <div class="form-group">
+                    <label for="type">Project Type</label>
+                    <select id="type" name="type">
+                      <option value="Residential">Residential</option>
+                      <option value="Commercial">Commercial</option>
+                      <option value="Interior">Interior</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group" style="margin-bottom:1.5rem;">
+                  <label for="message">Project Details</label>
+                  <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit" id="submit-btn">Submit Inquiry</button>
+              </form>
+            </div>
+
+            <!-- Info & Map -->
+            <div class="fade-right">
+              <div class="office-info">
+                <h2>Office Details</h2>
+                <div class="info-items">
+                  <div class="info-item">
+                    <div class="info-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                    <div>
+                      <h3>Headquarters</h3>
+                      <p>HARSHS CONSTRUCTIONS<br>42 Anna Salai, Teynampet<br>Chennai 600018<br>Tamil Nadu, India</p>
+                    </div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.61 2.68h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                    <div>
+                      <h3>Phone</h3>
+                      <p>+91 44 2434 5678</p>
+                    </div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                    <div>
+                      <h3>Email</h3>
+                      <p>info@harshsconstructions.com</p>
+                    </div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+                    <div>
+                      <h3>Hours</h3>
+                      <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="map"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>HARSHS CONSTRUCTIONS</h2>
+          <p>Building tomorrow's landmarks with precision, passion, and an unwavering commitment to architectural excellence.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#" onclick="navigate('home');return false;">Home</a></li>
+            <li><a href="#" onclick="navigate('about');return false;">About Us</a></li>
+            <li><a href="#" onclick="navigate('projects');return false;">Projects</a></li>
+            <li><a href="#" onclick="navigate('contact');return false;">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Harshs Constructions. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- Scripts -->
+<script src="data/projects.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
